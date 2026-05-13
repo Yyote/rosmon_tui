@@ -1,0 +1,90 @@
+#topic-panel {
+    width: 2fr;
+    height: 1fr;
+    border: solid $surface;
+    border-title-color: $text-muted;
+    border-title-background: $surface;
+}
+
+#topic-panel:focus-within {
+    border: solid $primary;
+    border-title-color: $primary-lighten-2;
+}
+
+#message-panel {
+    width: 3fr;
+    height: 1fr;
+    border: solid $surface;
+    border-title-color: $text-muted;
+    border-title-background: $surface;
+}
+
+#message-panel:focus-within {
+    border: solid $accent;
+    border-title-color: $accent-lighten-2;
+}
+
+#topic-panel > DataTable {
+    height: 1fr;
+}
+
+#message-panel > RichLog {
+    height: 1fr;
+}
+
+#message-header {
+    background: $surface;
+    color: $text;
+    text-style: bold;
+    padding: 0 1;
+    height: 3;
+    width: 1fr;
+}
+
+#hz-sparkline {
+    height: 1;
+    width: 1fr;
+    color: $success;
+    margin: 0 1;
+}
+
+#filter-input {
+    dock: bottom;
+    width: 1fr;
+    height: 1;
+    display: none;
+}
+
+#filter-input:focus {
+    border: solid $accent;
+}
+
+DataTable {
+    border: none;
+}
+
+DataTable:focus {
+    background: $surface;
+}
+
+DataTable > .datatable--header {
+    background: $surface;
+    color: $text-muted;
+    text-style: bold;
+}
+
+DataTable > .datatable--cursor {
+    background: $primary-darken-2;
+}
+
+RichLog {
+    border: none;
+}
+
+RichLog:focus {
+    background: $surface;
+}
+
+Footer {
+    background: $panel;
+}
